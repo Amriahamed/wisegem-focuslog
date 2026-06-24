@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusLog Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <div class="logo-area">
+        <div class="logo-dot"></div>
+        <h1>FocusLog</h1>
+      </div>
+      <span class="date-badge" id="date-display">Today</span>
+    </header>
+
+    <div class="hero-card">
+      <span class="hero-label">Total Browser Time</span>
+      <h2 id="total-time">0m 0s</h2>
+      <div class="hero-decoration"></div>
+    </div>
+
+    <div class="search-container">
+      <input type="text" id="search-input" placeholder="Search tracked domains..." autocomplete="off">
+    </div>
+
+    <main class="dashboard-content">
+      <div class="table-header">
+        <span>Website</span>
+        <span>Time Spent</span>
+      </div>
+      
+      <div class="empty-state" id="empty-state" style="display: none;">
+        <div class="empty-icon">☕</div>
+        <p>No websites tracked yet today.</p>
+        <span>Start browsing to log your activity.</span>
+      </div>
+
+      <div class="logs-list" id="logs-list"></div>
+    </main>
+
+    <footer class="app-footer">
+      <button id="reset-button" class="btn-danger">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6y"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path></svg>
+        Reset Data
+      </button>
+      <span class="version-tag">v1.0.0</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
